@@ -7,26 +7,6 @@
 
 ---
 
-##  GitHub Stats
-
-
-
-
-<div style="display: flex; gap: 20px; align-items: center;">
-  <img 
-    src="https://github-readme-streak-stats.herokuapp.com/?user=lasitheshanJR&theme=tokyonight" 
-    height="180em" 
-  />
-  <img 
-    src="https://github-readme-stats-fast.vercel.app/api?username=lasitheshanJR&show_icons=true&theme=tokyonight&hide_border=true" 
-    height="180em" 
-  />
-</div>
-
-
-
-
----
 
 ![snake svg](https://raw.githubusercontent.com/lasitheshanJR/lasitheshanJR/output/github-contribution-grid-snake-dark.svg)
 
