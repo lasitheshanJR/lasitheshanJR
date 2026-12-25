@@ -1,6 +1,6 @@
-<h1 align="center"> Hi , I'm Lasith Eeshan </h1> 
+<h1 align="left"> Hi , I'm Lasith Eeshan </h1> 
 
-<p align="center">
+<p align="left">
   <img src="https://komarev.com/ghpvc/?username=lasitheshanJR&label=PROFILE+VIEWS&style=for-the-badge&color=FF6347&labelColor=000000" alt="Profile Views" />
 </p>
 
@@ -23,6 +23,5 @@
   </a>
 </p>
 
----
 
-⭐ **If you like my work, consider giving a star to my repositories!**
+
