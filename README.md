@@ -1,4 +1,4 @@
-<h1 align="left"> Hi , I'm Lasith Eeshan </h1> 
+<h1 align="left"> Hi👋 </h1> 
 
 <p align="left">
   <img src="https://komarev.com/ghpvc/?username=lasitheshanJR&label=PROFILE+VIEWS&style=for-the-badge&color=FF6347&labelColor=000000" alt="Profile Views" />
@@ -6,8 +6,6 @@
 
 ![snake svg](https://raw.githubusercontent.com/lasitheshanJR/lasitheshanJR/output/github-contribution-grid-snake-dark.svg)
 
-
-##  Connect With Me
 
 <p align="center">
   <a href="https://www.linkedin.com/in/lasith-eeshan-b30a42382/">
